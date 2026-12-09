@@ -2,7 +2,7 @@
 
 Co-founder & CEO at [Pixelwand](https://www.pixelwand.io)
 
-Building products in TypeScript and writing about it along the way.
+Building one workspace for outbound sales: email, dialer, WhatsApp, forms and CRM on a single contact record. Previously co-founded Valuemetrix (acquired).
 
 - 🔭 Building Pixelwand
 - ⌨️ I write in TypeScript
