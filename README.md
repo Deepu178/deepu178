@@ -2,7 +2,7 @@
 
 Co-founder & CEO at [Pixelwand](https://www.pixelwand.io)
 
-Building one workspace for outbound sales: email, dialer, WhatsApp, forms and CRM on a single contact record. Previously co-founded Valuemetrix (acquired).
+Building one workspace that replaces your CRM, dialer, sequencer and WhatsApp tool. Previously co-founded Valuemetrix (acquired, October 2025).
 
 - 🔭 Building Pixelwand
 - 📫 deependra@pixelwand.io
