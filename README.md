@@ -2,6 +2,8 @@
 
 Co-founder & CEO at [Pixelwand](https://www.pixelwand.io)
 
+Building products in TypeScript and writing about it along the way.
+
 - 🔭 Building Pixelwand
 - ⌨️ I write in TypeScript
 - 📫 deependra@pixelwand.io
