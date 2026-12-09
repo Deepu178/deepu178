@@ -2,7 +2,7 @@
 
 Co-founder & CEO at [Pixelwand](https://www.pixelwand.io)
 
-Building one workspace that replaces your CRM, dialer, sequencer and WhatsApp tool. Previously co-founded Valuemetrix (acquired, October 2025).
+Building one workspace that replaces your CRM, dialer, sequencer and WhatsApp tool. Previously co-founded Valuemetrix (acquired, October 2025) and ran Timebase, a product studio that generated $300K+ in revenue serving clients across the US and Europe.
 
 - 🔭 Building Pixelwand
 - 📫 deependra@pixelwand.io
